@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a0f">
+  <title>Skill-Swap Demo</title>
+  <meta name="description" content="Skill-Swap by Team 07 Re:Think: demo video, live prototype, presentation and report.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --text: #fff; --text-2: rgba(255,255,255,.72); --text-3: rgba(255,255,255,.5); --glass: rgba(255,255,255,.05); --stroke: rgba(255,255,255,.14); }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #0b0a0f; color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+    body::before { content: ""; position: fixed; inset: -10%; z-index: -1; background: url("assets/bg/bg2.jpg") center / cover; filter: blur(30px) saturate(70%) brightness(45%); }
+    main { max-width: 960px; margin: 0 auto; padding: 40px 16px 56px; }
+    .kicker { font-size: 13px; color: var(--text-3); }
+    h1 { font-size: clamp(36px, 7vw, 56px); letter-spacing: -.035em; line-height: 1; margin: 10px 0 10px; }
+    .lead { font-size: 17px; line-height: 1.5; color: var(--text-2); max-width: 640px; margin: 0 0 6px; }
+    .team { font-size: 14px; color: var(--text-2); margin: 0 0 28px; }
+    .video { border-radius: 24px; overflow: hidden; border: 1px solid var(--stroke); background: #000; aspect-ratio: 16 / 9; }
+    video { width: 100%; height: 100%; display: block; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 16px; }
+    a.card { display: block; text-decoration: none; color: inherit; padding: 18px 20px; border-radius: 22px; background: var(--glass); border: 1px solid var(--stroke); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); transition: background .2s, transform .2s; }
+    a.card:hover { background: rgba(255,255,255,.1); transform: translateY(-2px); }
+    a.card:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    .card b { display: block; font-size: 17px; margin-bottom: 4px; }
+    .card span { font-size: 14px; color: var(--text-2); line-height: 1.4; }
+    .card.primary { background: #fff; color: #111; }
+    .card.primary span { color: #444; }
+    h2 { font-size: 15px; font-weight: 600; color: var(--text-3); margin: 34px 0 10px; }
+    .feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .f { padding: 14px 16px; border-radius: 18px; background: var(--glass); border: 1px solid var(--stroke); font-size: 14px; line-height: 1.45; color: var(--text-2); }
+    .f b { color: #fff; display: block; font-size: 15px; margin-bottom: 2px; }
+    footer { margin-top: 36px; font-size: 13px; color: var(--text-3); line-height: 1.6; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="kicker">CS7.301 Design Thinking · IIIT Hyderabad · Prof. Raman Saxena</div>
+  <h1>Skill-Swap</h1>
+  <p class="lead">Find teammates you can trust. Our research showed that finding people with the right skills isn't the hard part; trusting a stranger to deliver is. Skill-Swap makes reliability visible.</p>
+  <p class="team">Team 07 Re:Think · Tanishi Tyagi · Aniket Anand · Vigneshwar Mahalingam</p>
+
+  <div class="video"><video controls playsinline preload="metadata" poster="media/demo-poster.jpg"><source src="media/demo.mp4" type="video/mp4">Your browser can't play this video. <a href="media/demo.mp4">Download it</a>.</video></div>
+
+  <div class="grid">
+    <a class="card primary" href="index.html"><b>Open the live prototype</b><span>Works on phone and laptop. Swipe, match, agree a pact, rate.</span></a>
+    <a class="card" href="presentation.pdf"><b>Presentation</b><span>Our research and design process (PDF).</span></a>
+    <a class="card" href="report.pdf"><b>Project report</b><span>Full documentation with every figure (PDF).</span></a>
+    <a class="card" href="media/demo.mp4" download><b>Download the video</b><span>The demo above as an MP4 file.</span></a>
+  </div>
+
+  <h2>What's in the app, and why</h2>
+  <div class="feats">
+    <div class="f"><b>Swipe to match</b>Both people have to say yes, so nobody joins a team they didn't choose.</div>
+    <div class="f"><b>Why you match</b>Every match shows whose skills fill whose gaps, not just shared interests.</div>
+    <div class="f"><b>Like a specific answer</b>Reacting to someone's project with a note starts a real conversation.</div>
+    <div class="f"><b>Teammate ratings</b>Past teammates rate reliability, communication and skill, so you can see who delivers.</div>
+    <div class="f"><b>Mutual-friend intro</b>Ask someone you both know to introduce you, instead of messaging a stranger.</div>
+    <div class="f"><b>Team pact and check-ins</b>Agree roles, hours and check-ins before you start; one tap a week after that.</div>
+  </div>
+
+  <footer>The prototype uses sample data for demonstration. Survey respondents are anonymous.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14070c">
+  <meta name="description" content="Skill-Swap: find teammates you can trust. A working prototype by Team 07 Re:Think, CS7.301 Design Thinking, IIIT Hyderabad.">
+  <title>Skill-Swap · Find teammates you can trust</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='30%25'%3E%3Cstop offset='0' stop-color='%23ffd1c4'/%3E%3Cstop offset='.55' stop-color='%23ff5a6e'/%3E%3Cstop offset='1' stop-color='%234a0a1c'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" id="bg" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="stage">
+   <div class="unit" id="unit">
+    <aside class="story" aria-label="About this prototype">
+      <div class="kicker">CS7.301 Design Thinking · Team 07 Re:Think</div>
+      <div class="team" aria-label="Team members">
+        <div><b>Tanishi Tyagi</b> <span>2024111027</span></div>
+        <div><b>Aniket Anand</b> <span>2026204019</span></div>
+        <div><b>Vigneshwar Mahalingam</b> <span>2026204005</span></div>
+      </div>
+      <h1>Skill-Swap</h1>
+      <p class="lead">Find teammates you can trust, not just teammates with the right skills.</p>
+      <div class="panel">
+        <h3>Try the demo</h3>
+        <ol class="steps" id="demoSteps">
+          <li data-step="0"><i>1</i>Pick a mode and your skills</li>
+          <li data-step="1"><i>2</i>Swipe right, or like a specific answer</li>
+          <li data-step="2"><i>3</i>Match, then chat</li>
+          <li data-step="3"><i>4</i>Agree a team pact</li>
+          <li data-step="4"><i>5</i>Finish and rate each other</li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h3>What's inside, and why</h3>
+        <ul class="feats">
+          <li><b>Swipe to match</b><span>Both people have to say yes, so nobody joins a team they didn't choose.</span></li>
+          <li><b>Why you match</b><span>Every match shows whose skills fill whose gaps, not just shared interests.</span></li>
+          <li><b>Like a specific answer</b><span>Reacting to someone's project or prompt with a note starts a real conversation, not a cold "hi".</span></li>
+          <li><b>Teammate ratings</b><span>Past teammates rate reliability, communication and skill, so you can see who delivers.</span></li>
+          <li><b>Mutual-friend intro</b><span>Ask someone you both know to introduce you, instead of messaging a stranger.</span></li>
+          <li><b>Team pact</b><span>Agree roles, hours and check-ins before you start, so there are no surprises later.</span></li>
+        </ul>
+      </div>
+      <p class="tiny">Prototype with synthetic data. Use ← → keys to swipe.</p>
+    </aside>
+
+    <div class="phone" id="phone">
+      <div class="island" aria-hidden="true"></div>
+      <main class="device" aria-label="Skill-Swap app">
+        <div class="ambient" id="ambient" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        <div class="statusbar" aria-hidden="true">
+          <span id="clock">9:41</span>
+          <span class="sb-icons">
+            <svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+            <svg viewBox="0 0 16 12"><path d="M8 11.5l2.2-2.6a3.2 3.2 0 0 0-4.4 0zM3.4 6.6a6.8 6.8 0 0 1 9.2 0l1.4-1.6a9 9 0 0 0-12 0zM.4 3.4a11 11 0 0 1 15.2 0L17 1.8a13.2 13.2 0 0 0-18 0z"/></svg>
+            <span class="batt"></span>
+          </span>
+        </div>
+        <div id="app" class="app"></div>
+        <nav class="tabbar" id="tabbar" aria-label="Main">
+          <button data-tab="discover" aria-label="Discover"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.3-8.8A5.2 5.2 0 0 1 12 6.2a5.2 5.2 0 0 1 9.3 5C19 15.6 12 20 12 20z"/></svg><span>Discover</span></button>
+          <button data-tab="projects" aria-label="Projects"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="3.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="3.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="3.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="3.5"/></svg><span>Projects</span></button>
+          <button data-tab="inbox" aria-label="Inbox"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/></svg><span>Inbox</span><i class="badge" id="inboxBadge"></i></button>
+          <button data-tab="teams" aria-label="Teams"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.7-3.2 2.8-5 5.5-5s4.8 1.8 5.5 5M11.5 19c.7-3.2 2.4-5 4.5-5 2.7 0 4.3 1.8 5 5"/></svg><span>Teams</span></button>
+          <button data-tab="me" aria-label="Profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg><span>You</span></button>
+        </nav>
+        <div id="sheet" class="sheet" role="dialog" aria-modal="true" hidden></div>
+        <div id="overlay" class="overlay" hidden></div>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+        <div class="homebar" aria-hidden="true"></div>
+      </main>
+    </div>
+   </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
